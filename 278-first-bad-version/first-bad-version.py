@@ -6,8 +6,6 @@ class Solution:
         bad=n
         l=1
         r=n
-        if n==1 and isBadVersion(n):
-            return n
         while(l<=r):
             mid=(l+r)//2
             if isBadVersion(mid):
