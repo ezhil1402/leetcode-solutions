@@ -3,14 +3,14 @@
 
 class Solution:
     def firstBadVersion(self, n: int) -> int:
-        bad=(2**31)+1
+        bad=n
         l=1
         r=n
         if n==1 and isBadVersion(n):
             return n
         while(l<=r):
             mid=(l+r)//2
-            if isBadVersion(mid) and mid<bad:
+            if isBadVersion(mid):
                 bad=mid
                 r=mid-1
             else:
